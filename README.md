@@ -39,9 +39,9 @@ Most listed above have 4 or 5 sounds, some 50 (yes, 50)
 Honestly, some things are so varied in their sources that it's hard to make a hard category for them.
 
 ---instalation---
-GitHub will download the filter and the sounds as a single compressed ZIP file. This ZIP file will contain another folder with the sounds (gsounds) and a .filter file. (1.0 meme.filter)
+GitHub will download the filter and the sounds as a single compressed ZIP file. This ZIP file will contain another folder with the sounds (NS) and a .filter file. (1.0 meme.filter)
 Place the 1.0 memefilter.filter into the game directory (launch the game and press the folder icon in settings under game) to get there quickly) 
-Then place the folder containing the sound into the same directory, and you are done. (You may need to press the refresh button to get the filter to show up. Enjoy the new vocal stims.
+Then place the folder containing the sound into the same directory as the .filter file, and you are done. (You may need to press the refresh button to get the filter to show up. Enjoy the new vocal stims.
 ---DEMO---
 https://www.youtube.com/watch?v=0X9fNB563sA
 [This video only shows a fraction of the sounds and items ... it's what is had, ok]
