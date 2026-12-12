@@ -3,9 +3,9 @@
 # Path-Of-Exile-Meme-LootFillter
 A loot filter full of memes to keep the dopamine rolling during the POE2 experience.
 
-Currently, there are 250+ unique sounds. I started working on this before the 0.50 announcement....
+Currently, there are 520+ unique sounds. I started working on this before the 0.50 announcement....
 
--------Update 0.5.0 ---------
+-------Update 1.0 ---------
 
 This filter is full of memes and jokes for all of the major drops in POE2. Each category is designed to have multiple drop sounds, so things should not get repetitive. 
 
@@ -13,7 +13,7 @@ This filter is full of memes and jokes for all of the major drops in POE2. Each 
 There is not much actual filtering being done here; the filter is based on the NeverSink semi-strict filter setting, just hiding bad drops. 
 ---
 ---catagories of changes---
-1. All basic curreneys have at least 2 custom sounds. (but most have way more) The rule of thumb is that the rarer it is, the fewer sounds it may have, but the longer those sounds are.
+1. All basic currencies have at least 2 custom sounds. (but most have way more) The rule of thumb is that the rarer it is, the fewer sounds it may have, but the longer those sounds are.
 2. idols - umas and class of 09 quotes
 3. omens- regular show 
 4. emotions - Dracula flows
@@ -21,7 +21,7 @@ There is not much actual filtering being done here; the filter is based on the N
 6. tablets - Monty Python + some DBZ
 7. waystones - only one per tier 
 8. catalyts - Creeper( you better have said aw man) spongebob
-9. essences- big lez + some spongebob quotes
+9. essences- big lez + some SpongeBob quotes
 10. gems and lineage - I call it an uncut skill gem, rhymes with grug 
 11. relics- various vocal stims
 12. fragments - big lez
@@ -30,15 +30,17 @@ There is not much actual filtering being done here; the filter is based on the N
 15. A pool of sounds for all quest items. - too many to name 
 16. uniques - pool
 17. Verisum - vocal stims
-18. alloy voacl stims.
+18. Alloy vocal stims.
+-------------------------------------------
+^^^^^^THIS WAS THE LIST AT THE END OF 0.50, THERE ARE SO MANY TO UPDATE, AND I WANT TO PLAY SHADOW RN. 
 
-Most listed above have 4 or 5 sounds, some 20 (yes 20)
+Most listed above have 4 or 5 sounds, some 50 (yes, 50)
 
 Honestly, some things are so varied in their sources that it's hard to make a hard category for them.
 
 ---instalation---
-GitHub will download the filter and the sounds as a single compressed ZIP file. This zip file will contain another folder with the sounds (gsounds) and a .filter file. (0.50 meme.filter)
-Place the 0.50memefilter. filter into the game directory (launch the game and press the folder icon in settings( under game) to get there quickly) 
+GitHub will download the filter and the sounds as a single compressed ZIP file. This ZIP file will contain another folder with the sounds (gsounds) and a .filter file. (1.0 meme.filter)
+Place the 1.0 memefilter.filter into the game directory (launch the game and press the folder icon in settings under game) to get there quickly) 
 Then place the folder containing the sound into the same directory, and you are done. (You may need to press the refresh button to get the filter to show up. Enjoy the new vocal stims.
 ---DEMO---
 https://www.youtube.com/watch?v=0X9fNB563sA
