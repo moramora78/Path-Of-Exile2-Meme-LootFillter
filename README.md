@@ -34,7 +34,7 @@ There is not much actual filtering being done here; the filter is based on the N
 -------------------------------------------
 ^^^^^^THIS WAS THE LIST AT THE END OF 0.50, THERE ARE SO MANY TO UPDATE, AND I WANT TO PLAY SHADOW RN. 
 
-Most listed above have 4 or 5 sounds, some 50 (yes, 50)
+Most listed above have around 10 sounds, some 50 (yes, 50)
 
 Honestly, some things are so varied in their sources that it's hard to make a hard category for them.
 
