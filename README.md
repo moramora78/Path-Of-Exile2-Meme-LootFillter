@@ -12,25 +12,26 @@ This filter is full of memes and jokes for all of the major drops in POE2. Each 
 ---Filltering---
 There is not much actual filtering being done here; the filter is based on the NeverSink semi-strict filter setting, just hiding bad drops. 
 ---
----catagories of changes---
-1. All basic currencies have at least 2 custom sounds. (but most have way more) The rule of thumb is that the rarer it is, the fewer sounds it may have, but the longer those sounds are.
-2. idols - umas and class of 09 quotes
-3. omens- regular show 
-4. emotions - Dracula flows
-5. runes - miku (yes, the new ones too)
-6. tablets - Monty Python + some DBZ
-7. waystones - only one per tier 
-8. catalyts - Creeper( you better have said aw man) spongebob
-9. essences- big lez + some SpongeBob quotes
-10. gems and lineage - I call it an uncut skill gem, rhymes with grug 
-11. relics- various vocal stims
-12. fragments - big lez
-13. vault keys - duke nuke em
-14. sechamas and chaos keys - Bojack and Law and Order 
-15. A pool of sounds for all quest items. - too many to name 
-16. uniques - pool
-17. Verisum - vocal stims
-18. Alloy vocal stims.
+---catagories of changes---------------------------
+1. basic currencies have at least 10 sounds (barring a select few); many have many more. The rarer the item, the longer the sound can be.
+2. ------------------------------------------------
+3. idols - umas and class of 09 quotes
+4. omens- regular show 
+5. emotions - Dracula flows
+6. runes - miku (yes, the new ones too)
+7. tablets - Monty Python + some DBZ
+8. waystones - only one per tier 
+9. catalyts - Creeper( you better have said aw man) spongebob
+10. essences- big lez + some SpongeBob quotes
+11. gems and lineage - I call it an uncut skill gem, rhymes with grug 
+12. relics- various vocal stims
+13. fragments - big lez
+14. vault keys - duke nuke em
+15. sechamas and chaos keys - Bojack and Law and Order 
+16. A pool of sounds for all quest items. - too many to name 
+17. uniques - pool
+18. Verisum - vocal stims
+19. Alloy vocal stims.
 -------------------------------------------
 ^^^^^^THIS WAS THE LIST AT THE END OF 0.50, THERE ARE SO MANY TO UPDATE, AND I WANT TO PLAY SHADOW RN. 
 
@@ -42,7 +43,7 @@ Honestly, some things are so varied in their sources that it's hard to make a ha
 GitHub will download the filter and the sounds as a single compressed ZIP file. This ZIP file will contain another folder with the sounds (NS) and a .filter file. (1.0 meme.filter)
 Place the 1.0 memefilter.filter into the game directory (launch the game and press the folder icon in settings under game) to get there quickly) 
 Then place the folder containing the sound into the same directory as the .filter file, and you are done. (You may need to press the refresh button to get the filter to show up. Enjoy the new vocal stims.
----DEMO---
+---DEMO--- (0.50)
 https://www.youtube.com/watch?v=0X9fNB563sA
 [This video only shows a fraction of the sounds and items ... it's what is had, ok]
 
